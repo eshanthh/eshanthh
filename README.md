@@ -1,190 +1,163 @@
 <div align="center">
 
-  <p>
-    <img src="https://img.shields.io/badge/◈_◈_◈-22d3ee?style=for-the-badge&labelColor=020617" alt="Cyan signal pattern" />
-    <img src="https://img.shields.io/badge/◈_◈_◈-8b5cf6?style=for-the-badge&labelColor=020617" alt="Purple signal pattern" />
-    <img src="https://img.shields.io/badge/◈_◈_◈-f43f5e?style=for-the-badge&labelColor=020617" alt="Red signal pattern" />
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=320&section=header&text=ESHANTH%20ARJUN&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=Student%20Developer%20%C2%B7%20Java%20%C2%B7%20Full-Stack%20%C2%B7%20ML&descAlignY=65&descSize=22&animation=twinkling" width="100%"/>
 
-  <h1>◈ ESHANTH ARJUN ◈</h1>
-  <p><strong>╔══ BUILDING DIGITAL EXPERIENCES THAT FEEL IMPOSSIBLE ══╗</strong></p>
-  <p><code>◈ CREATIVE ENGINE ONLINE</code> <code>◈ JAVA MODULES LOADED</code> <code>◈ READY TO SHIP</code></p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=9D8CFF&center=true&vCenter=true&width=800&height=60&lines=Turning+ideas+into+things+people+can+use;Java+%2B+DSA+%2B+Full-Stack+Web;Learning+Machine+Learning+with+Python;Build.+Break.+Improve.+Ship." alt="Typing SVG" /></a>
 
-  <pre align="left"><code>╭─────────────────────── ◈ MISSION CONTROL ◈ ───────────────────────╮
-│  OPERATOR   ESHANTH@DEV-STATION       SECTOR   ~/future             │
-│  ──────────────────────────────────────────────────────────────────  │
-│  SIGNAL     ██████████████████░░  90%  │  STATUS   ● ONLINE          │
-│  FOCUS      JAVA / DSA / FULL-STACK   │  MODE     BUILD + LEARN     │
-│  ──────────────────────────────────────────────────────────────────  │
-│  ACTIVE MODULES                                                     │
-│  [01] THINK     [02] BUILD     [03] SHIP     [04] REPEAT            │
-│  ──────────────────────────────────────────────────────────────────  │
-│  &gt; system.check() ................. all systems nominal              │
-│  &gt; next.move() .................... create something remarkable      │
-╰──────────────────────────── STATUS: READY ─────────────────────────╯</code></pre>
-
-  <table>
-    <tr>
-      <td align="left">
-        <strong>◉ SYSTEM ONLINE</strong><br>
-        <sub>Student developer · Java · Full-stack web</sub>
-      </td>
-      <td align="right">
-        <strong>LIVE FROM</strong><br>
-        <sub>Pune, India 🇮🇳</sub>
-      </td>
-    </tr>
-  </table>
-
-  <img src="https://img.shields.io/badge/◈_01-THINK-020617?style=for-the-badge&labelColor=06b6d4&color=020617" alt="Think" />
-  <img src="https://img.shields.io/badge/◈_02-BUILD-020617?style=for-the-badge&labelColor=2563eb&color=020617" alt="Build" />
-  <img src="https://img.shields.io/badge/◈_03-SHIP-020617?style=for-the-badge&labelColor=7c3aed&color=020617" alt="Ship" />
-
-  <br><br>
-
-  <a href="https://github.com/eshanthh">
-    <img src="https://img.shields.io/badge/EXPLORE%20CODE-020617?style=for-the-badge&logo=github&logoColor=67e8f9&labelColor=020617" alt="Explore code on GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/eshanth-arjun">
-    <img src="https://img.shields.io/badge/CONNECT-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=1d4ed8" alt="Connect on LinkedIn" />
-  </a>
-  <a href="mailto:eshantharjun9@gmail.com">
-    <img src="https://img.shields.io/badge/START%20A%20CONVERSATION-e11d48?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=e11d48" alt="Email Eshanth Arjun" />
-  </a>
-
-  <br>
-
-  <img src="https://komarev.com/ghpvc/?username=eshanthh&style=flat-square&color=0ea5e9&label=VISITORS" alt="Profile visitors" />
-
-  <br><br>
-
-  <p>
-    <img src="https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-00e5ff?style=flat-square&labelColor=020617" alt="Neon divider" />
-  </p>
-
-  <hr>
+<img src="https://komarev.com/ghpvc/?username=eshanthh&label=Profile%20views&color=7b6cf0&style=for-the-badge" alt="Profile views"/>
+<a href="https://github.com/eshanthh?tab=followers"><img src="https://img.shields.io/github/followers/eshanthh?style=for-the-badge&logo=github&color=302b63" alt="Followers"/></a>
+<img src="https://img.shields.io/badge/Based%20in-Pune%2C%20India-9D8CFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Pune"/>
+<img src="https://img.shields.io/badge/Goal-2026%20Internship-24243e?style=for-the-badge" alt="Goal"/>
 
 </div>
 
-## ◈ Who is Eshanth?
+<br/>
 
-<table>
-  <tr>
-    <td width="62%" valign="top">
-      <h3>Curious by default. Building on purpose.</h3>
-      <p>
-        I’m <strong>Eshanth Arjun</strong>, a student developer from
-        <strong>Pune, Maharashtra, India</strong>.
-      </p>
-      <p>
-        I like taking an idea from a rough sketch to something people can
-        actually use. That means learning the fundamentals, writing the code,
-        breaking things, and coming back with a better version.
-      </p>
-      <p>
-        Right now, I’m sharpening my <strong>Java and DSA</strong> skills while
-        building my path toward <strong>full-stack development</strong>.
-      </p>
-    </td>
-    <td width="38%" valign="top">
-      <h3>Current coordinates</h3>
-      <p>📍 Pune, India</p>
-      <p>🎯 Java · DSA · Full-stack</p>
-      <p>🧪 Learning by building</p>
-      <p>🌱 Open to collaboration</p>
-    </td>
-  </tr>
-</table>
+# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32"/> Hey, I'm Eshanth
 
-### The build loop
+<img align="right" width="320" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java"/>
+
+I'm a student developer from **Pune, India** who loves taking an idea from a rough sketch to something people can actually use.
+
+- 🔭 Building full-stack projects like **applyFlow** and **AI Interview Platform**
+- 🌱 Learning **Machine Learning** (Python, NumPy, Pandas, Scikit-learn) and sharpening **DSA in Java**
+- 🏆 Hackathon builder: **College TechFusion** was built at a college hackathon
+- 🏗️ Studying **system design** to think beyond single files
+- 🤝 Open to **open-source, internships, and ambitious people to build with**
+- ⚡ My loop: `Idea → Learn → Build → Break → Improve → Ship`
+
+<br clear="all"/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 <div align="center">
 
-`IDEA` &nbsp;→&nbsp; `LEARN` &nbsp;→&nbsp; `BUILD` &nbsp;→&nbsp; `BREAK` &nbsp;→&nbsp; `IMPROVE` &nbsp;→&nbsp; `SHIP`
-
-</div>
-
-I’m currently:
-
-- Building frontend experiences with **HTML, CSS, JavaScript, TypeScript, and Tailwind CSS**
-- Exploring backend development with **Node.js**
-- Practising **data structures and algorithms in Java**
-- Looking for **open-source projects, internships, and ambitious people to build with**
-
-## Tech stack
-
-<div align="center">
+# 🛠️ Tech Stack
 
 ### Languages
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,python,js,html,css&perline=5" height="70"/></a>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,java,python" alt="HTML, CSS, JavaScript, TypeScript, Java, Python" />
+### Tools and Platforms
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=4" height="70"/></a>
 
-### Frameworks, tools & platforms
-
-<img src="https://skillicons.dev/icons?i=tailwind,nodejs,express,angular,git,github,vscode,linux" alt="Tailwind CSS, Node.js, Express, Angular, Git, GitHub, VS Code, Linux" />
-
-### Data & machine learning
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" alt="NumPy, Pandas, and Scikit-learn" />
+### Learning Now
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 
 </div>
 
-## What I’m working on
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Currently learning</h3>
-      <ul>
-        <li>Machine learning with Python, NumPy, Pandas, and Scikit-learn</li>
-        <li>Data structures and algorithms in Java</li>
-        <li>System design and scalable software architecture</li>
-        <li>Backend development with Node.js and Express</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>2026 goals</h3>
-      <ul>
-        <li>Build practical ML and full-stack projects</li>
-        <li>Make meaningful open-source contributions</li>
-        <li>Strengthen DSA and system design fundamentals</li>
-        <li>Earn a software engineering internship</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## GitHub at a glance
+# 🚀 Featured Projects
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=eshanthh&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0f172a&amp;title_color=60a5fa&amp;icon_color=38bdf8&amp;text_color=cbd5e1&amp;rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eshanthh&amp;layout=compact&amp;hide_border=true&amp;bg_color=0f172a&amp;title_color=60a5fa&amp;text_color=cbd5e1" alt="Top languages" />
+| Project | What it does | Stack |
+|---|---|---|
+| 🧭 [**applyFlow**](https://github.com/eshanthh/applyFlow) | Job application tracking made simple | JavaScript |
+| 🤖 [**AI Interview Platform**](https://github.com/eshanthh/Ai-Interview-Platform) | Practice interviews with AI | JavaScript |
+| 🏆 [**College TechFusion**](https://github.com/eshanthh/college-techfusion) | Team website built at a college hackathon | HTML, CSS |
+| 🥁 [**Drum Kit**](https://github.com/eshanthh/drum-kit) | Playable drum kit in the browser | JavaScript |
+| 🏗️ [**SystemDesign**](https://github.com/eshanthh/SystemDesign) | Notes and practice on system design | Java |
+| 📚 [**sem3-backEnd**](https://github.com/eshanthh/sem3-backEnd) | Semester 3 back-end work | Java |
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=eshanthh&amp;hide_border=true&amp;background=0f172a&amp;ring=2563eb&amp;fire=e11d48&amp;currStreakLabel=60a5fa&amp;sideLabels=cbd5e1&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;dates=94a3b8" alt="GitHub contribution streak" />
+<a href="https://github.com/eshanthh/applyFlow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eshanthh&repo=applyFlow&theme=tokyonight&hide_border=true" width="48%"/></a>
+<a href="https://github.com/eshanthh/Ai-Interview-Platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eshanthh&repo=Ai-Interview-Platform&theme=tokyonight&hide_border=true" width="48%"/></a>
+<a href="https://github.com/eshanthh/college-techfusion"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eshanthh&repo=college-techfusion&theme=tokyonight&hide_border=true" width="48%"/></a>
+<a href="https://github.com/eshanthh/drum-kit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=eshanthh&repo=drum-kit&theme=tokyonight&hide_border=true" width="48%"/></a>
 
 </div>
 
-## A little philosophy
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-> Consistency beats talent when talent doesn’t show up.
-
-I’m always open to learning from other developers, contributing to meaningful projects, and building things that make people’s work a little easier.
+# 📊 GitHub at a Glance
 
 <div align="center">
 
-### Let’s build something useful.
+<img src="https://github-readme-stats.vercel.app/api?username=eshanthh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="195"/>
+<img src="https://github-readme-streak-stats.demolab.com?user=eshanthh&theme=tokyonight&hide_border=true" height="195"/>
 
-<a href="mailto:eshantharjun9@gmail.com">Get in touch</a> ·
-<a href="https://www.linkedin.com/in/eshanth-arjun">Connect on LinkedIn</a> ·
-<a href="https://github.com/eshanthh">Explore my projects</a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eshanthh&layout=donut&theme=tokyonight&hide_border=true" height="220"/>
+<img src="https://github-profile-trophy.vercel.app/?username=eshanthh&theme=tokyonight&no-frame=true&row=1&column=4" height="130"/>
 
-<br><br>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eshanthh&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" alt="" />
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+# 🧠 More About Me
+
+I started coding because I like making things work, and I stayed because there is always a harder problem one step ahead. Right now most of my time goes into three things: building full-stack projects, getting stronger at data structures and algorithms in Java, and learning how machine learning actually works instead of just calling a library.
+
+I learn by building. I pick a project a little beyond my current skill, get stuck, read, break things, fix them, and ship a version I can show. Then I go back and improve it. Most of my repos are the result of that loop, and each one taught me something the last one didn't.
+
+### 🔨 How I Work
+
+- **Start small.** Get a rough version running first, then make it good.
+- **Read the error.** Most bugs explain themselves if I slow down.
+- **Write things down.** My SystemDesign notes are how I turn confusion into understanding.
+- **Ship it.** A finished project beats a perfect idea.
+- **Ask and share.** Hackathons taught me that a team moves faster when everyone talks.
+
+### 📖 What I'm Learning Right Now
+
+- **Java and DSA:** arrays, strings, recursion, trees, graphs and dynamic programming, one problem at a time
+- **Full-stack web:** connecting a front end to a back end, handling data, and building flows real users can follow
+- **Machine learning:** data cleaning with Pandas, numerical work with NumPy, and training and evaluating models with Scikit-learn
+- **System design:** how services, databases and caches fit together as an app grows
+
+### 💡 What I Want to Build Next
+
+- A small ML project that solves a real everyday problem, end to end
+- A cleaner, faster version of applyFlow with better tracking and reminders
+- More interview-prep tools, building on the AI Interview Platform
+- Something useful for my college community
+
+### 🤝 Let's Work Together
+
+I'd love to hear from you if you are working on an open-source project that needs a hand, hiring interns for software engineering, or building something and looking for a teammate. I'm happy to learn on the job and I take feedback well.
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+# 🗺️ Roadmap
+
+| Focus | Goal | Status |
+|---|---|---|
+| 🧠 Machine Learning | Ship a practical ML project with Scikit-learn | 🟡 In progress |
+| 🌐 Full-Stack | Finish and polish applyFlow and AI Interview Platform | 🟡 In progress |
+| 🧩 DSA in Java | Build a daily problem-solving habit | 🟢 Ongoing |
+| 🏗️ System Design | Turn notes into real design write-ups | 🟢 Ongoing |
+| 🌍 Open Source | Land first meaningful contributions | 🔵 Next |
+| 💼 Career | Earn a software engineering internship in 2026 | 🔴 Target |
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+# 📫 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/eshanthh"><img src="https://img.shields.io/badge/GitHub-eshanthh-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<!-- Add yours:
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+-->
+
+<br/><br/>
+
+> **Consistency beats talent when talent doesn't show up.**
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Thanks+for+stopping+by!;Let%27s+build+something+useful+together+%F0%9F%9A%80" alt="Thanks"/>
+
+### ⭐ Like what you see? Drop a star on a project.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=160&section=footer" width="100%"/>
 
 </div>
